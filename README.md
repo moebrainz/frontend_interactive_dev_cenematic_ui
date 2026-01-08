@@ -15,7 +15,7 @@ https://drive.google.com/file/d/1aSqRvAU77OLhHsXlIlDFCAHDW4vDU_Gl/view?usp=shari
 This project is a cinematic, scroll-driven interactive UI experience built with **Next.js**, **GSAP**, and **Tailwind CSS**.  
 The goal was to create an emotionally engaging narrative using motion, timing, and visual hierarchy rather than traditional page navigation.
 
-The experience progresses through multiple scenes, each designed to build tension and immersion, culminating in an emotional peak (“The Dream”).
+The experience progresses through multiple scenes, each designed to build tension and immersion, culminating in an emotional peak.
 
 ---
 
