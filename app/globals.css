@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --primary: #ffffff;
+  --primary-foreground: 10 8% 8%;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* Prefer the Kilimanjaro variable injected by next/font in layout.tsx.
+     Fallback to common serif fonts if the variable is not present. */
+  font-family: var(
+    --font-kilimanjaro,
+    Georgia,
+    "Times New Roman",
+    Times,
+    serif
+  );
+}
+
+/* Utility: masked image using CSS masks
+   Use by adding the `masked-img` class to an element that has a background
+   or solid color. Masking an <img> element works in modern browsers but may
+   need `display:block` and `object-fit` adjustments. */
+
+.masked-img {
+  /* Use cover so the mask fills the element by default; change to 'contain' if you
+     want the entire mask to be visible and scaled down inside the element. */
+  -webkit-mask-image: url("/images/afri-map.png");
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: cover;
+
+  mask-image: url("/images/afri-map.png");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: cover;
+
+  /* For quick diagnostics, uncomment to see the masked area */
+  /* background: red; */
+}
+
+@layer components {
+  #continent {
+    .continent-img {
+      @apply md:w-[60vw] w-full h-[60vh] md:h-[80vh] rounded-4xl overflow-hidden relative;
+    }
+  }
+}
