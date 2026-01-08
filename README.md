@@ -5,6 +5,9 @@
 **Live URL:**  
 https://frontend-interactive-dev-cenematic.vercel.app/
 
+**Video Walkthrough URL:**
+https://drive.google.com/file/d/1aSqRvAU77OLhHsXlIlDFCAHDW4vDU_Gl/view?usp=sharing
+
 ---
 
 ## Overview
